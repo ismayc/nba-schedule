@@ -338,7 +338,7 @@ export const GAMES = [
   {"id":"401937100","tip":"2026-12-07T00:00:00.000Z","seasonType":"regular","home":"MIN","away":"LAC","venue":"Target Center","city":"Minneapolis","state":"MN","broadcast":["DAZN MIN","ClipperVision"]},
   {"id":"401937101","tip":"2026-12-07T00:00:00.000Z","seasonType":"regular","home":"OKC","away":"LAL","venue":"Paycom Center","city":"Oklahoma City","state":"OK","broadcast":["KSBI","Thunder App","Spectrum Sports Net","Spectrum Sports Net +"]},
   {"id":"401937102","tip":"2026-12-07T02:00:00.000Z","seasonType":"regular","home":"DEN","away":"SAC","venue":"Ball Arena","city":"Denver","state":"CO","leagueTv":["Altitude/Altitude+","NBCSCA/PCK-SAC"]},
-  {"id":"401937103","tip":"2026-12-08T00:00:00.000Z","seasonType":"regular","home":"IND","away":"MIA","venue":"Gainbridge Fieldhouse","city":"Indianapolis","state":"IN","broadcast":["Peacock","NBCSN","DAZN IND"]},
+  {"id":"401937103","tip":"2026-12-08T00:00:00.000Z","seasonType":"regular","home":"IND","away":"MIA","venue":"Gainbridge Fieldhouse","city":"Indianapolis","state":"IN","broadcast":["NBCSN","DAZN IND"]},
   {"id":"401937104","tip":"2026-12-08T00:30:00.000Z","seasonType":"regular","home":"TOR","away":"CHA","venue":"Scotiabank Arena","city":"Toronto","state":"ON","leagueTv":["TSN/TSN+","TV 64/DAZN-CHA"]},
   {"id":"401937105","tip":"2026-12-08T01:00:00.000Z","seasonType":"regular","home":"CHI","away":"BKN","venue":"United Center","city":"Chicago","state":"IL","broadcast":["DAZN (YES)"]},
   {"id":"401937106","tip":"2026-12-08T01:00:00.000Z","seasonType":"regular","home":"NO","away":"GS","venue":"Smoothie King Center","city":"New Orleans","state":"LA","broadcast":["GCSEN","Pelicans.com"]},
