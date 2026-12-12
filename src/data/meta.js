@@ -2,4 +2,4 @@
 // When the committed data last changed. Rewritten only when a refresh changes a data
 // file or a logo, so its age is the age of the snapshot the site is serving.
 
-export const DATA_UPDATED_AT = '2026-12-12T02:23:26.671Z'
+export const DATA_UPDATED_AT = '2026-12-12T10:07:10.078Z'
