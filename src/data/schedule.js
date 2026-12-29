@@ -532,7 +532,7 @@ export const GAMES = [
   {"id":"401910256","tip":"2027-01-04T00:00:00.000Z","seasonType":"regular","home":"HOU","away":"CLE","venue":"Toyota Center (Houston)","city":"Houston","state":"TX","broadcast":["NBA League Pass","DAZN CLE"]},
   {"id":"401910257","tip":"2027-01-04T00:00:00.000Z","seasonType":"regular","home":"MIN","away":"SA","venue":"Target Center","city":"Minneapolis","state":"MN","broadcast":["NBA TV","DAZN MIN","DAZN SAS"]},
   {"id":"401910258","tip":"2027-01-04T01:00:00.000Z","seasonType":"regular","home":"OKC","away":"SAC","venue":"Paycom Center","city":"Oklahoma City","state":"OK","broadcast":["NBA League Pass","KSBI","Thunder App"]},
-  {"id":"401910259","tip":"2027-01-05T00:00:00.000Z","seasonType":"regular","home":"IND","away":"CHI","venue":"Gainbridge Fieldhouse","city":"Indianapolis","state":"IN","broadcast":["NBCSN"]},
+  {"id":"401910259","tip":"2027-01-05T00:00:00.000Z","seasonType":"regular","home":"IND","away":"CHI","venue":"Gainbridge Fieldhouse","city":"Indianapolis","state":"IN","broadcast":["NBCSN","Peacock"]},
   {"id":"401910260","tip":"2027-01-05T00:00:00.000Z","seasonType":"regular","home":"PHI","away":"ATL","venue":"Xfinity Mobile Arena","city":"Philadelphia","state":"PA","broadcast":["NBA League Pass"]},
   {"id":"401910261","tip":"2027-01-05T01:00:00.000Z","seasonType":"regular","home":"NO","away":"DAL","venue":"Smoothie King Center","city":"New Orleans","state":"LA","broadcast":["NBA League Pass","GCSEN","Pelicans.com","KFAA-TV","MavsTV"]},
   {"id":"401910262","tip":"2027-01-05T02:00:00.000Z","seasonType":"regular","home":"PHX","away":"BOS","venue":"Mortgage Matchup Center","city":"Phoenix","state":"AZ","broadcast":["NBA League Pass","Suns Live","Arizona's Family 3TV"]},
